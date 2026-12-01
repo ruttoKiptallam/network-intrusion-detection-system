@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+
+# Large datasets
+ml/data/raw/*
+ml/data/processed/*
+
+# Generated model files
+ml/saved_models/*.pkl
+ml/saved_models/*.joblib
+
+# System files
+.DS_Store
+.vscode/
